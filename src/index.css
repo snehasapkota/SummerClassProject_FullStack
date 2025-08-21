@@ -1,0 +1,33 @@
+.active {
+  background: rgb(205, 137, 205);
+  color: white;
+}
+.navbar {
+  background-color: #ebdff6;
+  padding: 30px;
+  justify-content: center;
+  display: flex;
+  box-shadow: 0 4px 2px -2px gray;
+}
+.navbar a {
+  color: black;
+  text-decoration: none;
+  padding: 20px;
+}
+.navbar a:hover {
+  background-color: #d6d9f5;
+}
+
+.navbar a.active {
+  background-color: rgb(237, 176, 237);
+  color: white;
+}
+.navbar logout {
+  background-color: #d6d9f5;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  
+  
+}
